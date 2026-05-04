@@ -1,0 +1,6 @@
+pandas
+numpy
+biopython
+torch
+fair-esm
+
